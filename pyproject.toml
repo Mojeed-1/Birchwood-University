@@ -1,0 +1,31 @@
+[project]
+name = "c-seg"
+version = "0.1.0"
+description = "Customer Segmentation Machine Learning Project"
+readme = "README.md"
+authors = [
+    { name = "Mojeed-1", email = "adeolakunbimajkab@gmail.com" }
+]
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "catboost>=1.2.10",
+    "ipykernel>=6.29",
+    "lightgbm>=4.7.0",
+    "matplotlib>=3.9",
+    "mlflow>=3.19.0",
+    "notebook>=7.7.0",
+    "numpy>=2.2",
+    "pandas>=2.2",
+    "scikit-learn>=1.6",
+    "seaborn>=0.13.2",
+    "tensorflow>=2.22.1",
+    "xgboost>=3.5.0",
+]
+
+[project.scripts]
+c-seg = "c_seg:main"
+
+[build-system]
+requires = ["uv_build>=0.13.11,<0.14.0"]
+build-backend = "uv_build"
+
